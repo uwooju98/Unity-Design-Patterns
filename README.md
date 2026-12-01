@@ -12,6 +12,7 @@ Unity와 C#을 기반으로 게임 개발에 활용되는 객체지향 설계 �
 | 생성 패턴 | [01. Factory](./01.Factory/) | 객체 생성 책임 분리 |
 | 생성 및 최적화 | [02. Object Pool](./02.ObjectPool/) | 객체 재사용과 생명주기 관리 |
 | 생성 패턴 | [03. Singleton](./03.Singleton/) | 단일 인스턴스, 전역 접근, 씬 전환 |
+| 행동 패턴 | [04. Command](./04.Command/) | 행동 객체화, 실행 이력, Undo 및 Redo |
 
 ## 설계 기준
 

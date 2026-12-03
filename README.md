@@ -17,6 +17,7 @@ Unity와 C#을 기반으로 게임 개발에 활용되는 객체지향 설계 �
 | 행동 패턴 | [06. Observer](./06.Observer/) | 이벤트 기반 통신 및 결합도 감소 |
 | 아키텍처 패턴 | [07. MVP](./07.MVP/) | 데이터와 표현의 분리, UI 갱신 및 책임 관리 |
 | 행동 패턴 | [08. Strategy](./08.Strategy/) | 알고리즘 교체, 데이터 소유권 및 실행 상태 관리 |
+| 추가 패턴 | [09–13. Additional Patterns](./09-13.AdditionalPatterns/) | Flyweight, Dirty Flag, Event Bus, Service Locator, Facade |
 
 ## 설계 기준
 
